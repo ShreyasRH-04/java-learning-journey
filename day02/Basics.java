@@ -26,7 +26,7 @@ public class Basics {
         System.out.println(m++); // first print 5 and then increment to 6 ( m = 6)
         System.out.println(++m); // first increment 6 to 7 and print it, and then assign 7 to 'm'
 
-        String status = age>=18 ? "Adult" : "Minor";
+        String status = age >= 18 ? "Adult" : "Minor";
         System.out.println(status);
     }
 }
