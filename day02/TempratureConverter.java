@@ -2,6 +2,7 @@ package day02;
 
 public class TempratureConverter {
     public static void main(String[] args){
+
         double celcius = 37;
 
         double f = (celcius * 9.0/5) + 32;
