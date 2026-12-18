@@ -1,4 +1,4 @@
-# Java 60 Days: Learning Journey
+# Java Learning Journey
 
 My 60-day plan to become a job-ready Java developer, from core Java to a deployed Spring Boot project, using only free resources.
 
@@ -51,6 +51,6 @@ src/
 
 ## How to run
 1. Install JDK 21.
-2. Clone the repo: `git clone https://github.com/ShreyasRH-04/java-60-days.git`
+2. Clone the repo: `git clone https://github.com/ShreyasRH-04/java-learning-journey.git`
 3. Open it in IntelliJ IDEA.
 4. Open any class and click the green run button next to `main`.
