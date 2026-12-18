@@ -11,7 +11,7 @@ public class ArraysUtilDemo {
         System.out.println(Arrays.toString(a));
 
         int idx = Arrays.binarySearch(a, 9);
-        System.out.println("Index of 9: " + idx);
+        System.out.println("Index of 9: " + idx); // 4 (after sorting)
 
         // Fill every slot with one value
         int[] zeros = new int[5];
@@ -25,7 +25,7 @@ public class ArraysUtilDemo {
         System.out.println(Arrays.equals(a, copy));   // true (compare contents element by element)
         System.out.println(a == copy);                // false (different arr objects) (compare element ref obj)
 
-        int[][] m = {{1,2}, {3,4}};
-        System.out.println(Arrays.deepToString(m)); // print multi-dimentional array
+        int[][] m = { {1,2}, {3,4} };
+        System.out.println(Arrays.deepToString(m)); // print multidimensional array
     }
 }
