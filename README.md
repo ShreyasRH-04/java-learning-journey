@@ -51,6 +51,6 @@ src/
 
 ## How to run
 1. Install JDK 21.
-2. Clone the repo: `git clone https://github.com/<your-username>/java-60-days.git`
+2. Clone the repo: `git clone https://github.com/ShreyasRH-04/java-60-days.git`
 3. Open it in IntelliJ IDEA.
 4. Open any class and click the green run button next to `main`.
