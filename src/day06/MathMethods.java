@@ -1,7 +1,6 @@
 package day06;
 
 public class MathMethods {
-
     static boolean isPrime(int n){
 
         if (n <= 1){
