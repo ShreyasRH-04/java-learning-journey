@@ -11,7 +11,6 @@ public class Main {
        System.out.println();
 
        System.out.printf("%-10s %-5s %-5s %n", "Name", "Age", "CGPA");
-
        System.out.printf("%-10s %-5d %-5.1f %n", name, age, cgpa);
     }
 }
