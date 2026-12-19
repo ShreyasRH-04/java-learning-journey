@@ -7,7 +7,6 @@ public class Calculator {
         char c = 'y';
 
         System.out.println("---- Calculator Program ----");
-
         while (c == 'y') {
 
             System.out.print("Enter any 2 value: ");
