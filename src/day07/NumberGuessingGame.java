@@ -1,4 +1,3 @@
-
 package day07;
 
 import java.util.Scanner;
