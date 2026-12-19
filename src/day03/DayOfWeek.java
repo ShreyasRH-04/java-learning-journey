@@ -18,7 +18,6 @@ public class DayOfWeek {
             case 7 -> "Sunday";
             default -> "Invalid day";
         };
-
         System.out.println("Day: " + dayName);
 
         sc.close();
