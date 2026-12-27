@@ -18,8 +18,8 @@ Shreyas Hucche, Information Technology student at Trinity Academy of Engineering
 
 | Phase | Days | Topics | Status |
 |-------|------|--------|--------|
-| 1 | 1-15 | Core Java foundations | In progress |
-| 2 | 16-30 | OOP, Collections, Java 8+ | Not started |
+| 1 | 1-15 | Core Java foundations | Done |
+| 2 | 16-30 | OOP, Collections, Java 8+ | In progress |
 | 3 | 31-40 | Tools, SQL, JDBC, testing | Not started |
 | 4 | 41-55 | Spring Boot and REST APIs | Not started |
 | 5 | 56-60 | Capstone, Docker, deployment | Not started |
@@ -38,6 +38,11 @@ Shreyas Hucche, Information Technology student at Trinity Academy of Engineering
 | 8 | Arrays | `ArrayOperations`, `BubbleSort` |
 | 9 | 2D arrays, Arrays class | `MatrixOperations` |
 | 10 | Strings, StringBuilder | `StringPrograms` (palindrome, anagram) |
+| 11 | Wrapper classes, Math, Random | `PasswordGenerator` |
+| 12 | Exception handling | `SafeCalculator` |
+| 13 | Custom exceptions, file I/O | `StudentMarks` |
+| 14 | Recursion | `RecursionPrograms` (factorial, binary search) |
+| 15 | Review + mini project | `AtmApp` |
 
 ## Project structure
 Each day has its own package:
