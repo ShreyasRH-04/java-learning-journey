@@ -29,4 +29,24 @@ public class Student {
     static int getTotalStudents() {
         return totalStudent;
     }
+
+    static double schoolAverage(Student[] list) {
+        double total = 0;
+
+        for(int i=0; i<list.length; i++) {
+            total += list[i].marks;
+        }
+
+        return (total/list.length);
+    }
+
+    static Student findTopper(Student[] list) {
+        Student topper = list[0];
+        for(int i=1; i<list.length; i++) {
+            if(list[i].marks > topper.marks) {
+                topper = list[i];
+            }
+        }
+        return topper;
+    }
 }

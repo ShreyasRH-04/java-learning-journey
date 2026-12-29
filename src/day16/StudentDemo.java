@@ -29,6 +29,21 @@ public class StudentDemo {
         System.out.println(s5.isPassed());
 
         System.out.println("Total Students: "+Student.getTotalStudents());
+
+        Student[] list = new Student[3];
+        list[0] = new Student("Ram", 1,80.5);
+        list[1] = new Student("Malhar", 2, 85.7);
+        list[2] = new Student("Ishwar", 4, 87.78);
+        System.out.println();
+        for(int i=0; i<list.length; i++) {
+            list[i].display();
+        }
+
+        System.out.println("School Average: " + Student.schoolAverage(list));
+
+        Student topper = Student.findTopper(list);
+        System.out.println("School Topper:");
+        topper.display();
     }
 }
 
